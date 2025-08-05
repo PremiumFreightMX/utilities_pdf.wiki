@@ -18,3 +18,4 @@ Haz clic en "Variables de entorno...".
 En "Variables del sistema", selecciona la variable Path y haz clic en "Editar...".  
 Haz clic en "Nuevo" y pega la ruta copiada (C:\poppler-23.11.0\Library\bin).  
 Presiona "Aceptar" en todas las ventanas para guardar los cambios.  
+Instalar software gs10051w64 en raiz (con darle siguiente y aceptar todo basta) es necesario verificar que este agregado correctamente al PATH, este ultimo paso lo realiza automaticamente.
